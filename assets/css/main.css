@@ -264,6 +264,23 @@ hr {
     .inner {
       max-width: calc(100% - 3rem); } }
 
+.image--advogado {
+  background-image: url('../../images/image--advogado.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 520px;
+  width: 50%;
+}
+
+.content--flex {
+  display: flex;
+}
+
+.sobre--nos {
+  width: 50%;
+}
+
 /* Button */
 input[type="submit"],
 input[type="reset"],
@@ -1390,6 +1407,22 @@ ul.actions {
       .row.gtr-200.gtr-uniform > * {
         padding-top: 3rem; } }
 @media screen and (max-width: 980px) {
+  .content--flex,
+  .content--flex > .content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .content--flex > .content {
+    width: 100%;
+    align-items: center;
+  }
+
+  .content--flex .content iframe {
+    width: 100% !important;
+    height: 400px;
+  }
+
   .row {
     display: flex;
     flex-wrap: wrap;
@@ -2514,7 +2547,7 @@ body {
   -webkit-justify-content: center;
   -ms-justify-content: center;
   justify-content: center;
-  background-image: linear-gradient(rgba(17, 17, 17, 0.25), rgba(17, 17, 17, 0.25)), url("../../images/banner.jpg");
+  background-image: linear-gradient(rgba(17, 17, 17, 0.25), rgba(17, 17, 17, 0.25)), url("../../images/banner--pages.webp");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
